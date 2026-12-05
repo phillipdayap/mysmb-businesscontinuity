@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-05T07:00:00+08:00",
+  "generated_at": "2026-12-05T08:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -17,11 +17,11 @@ window.PBCA_FEED = {
     "outlook_3day": [
       {
         "date": "Dec 5",
-        "summary": "Cloudy, 16% chance of rain. Max ~33°C."
+        "summary": "Cloudy, 14% chance of rain. Max ~33°C."
       },
       {
         "date": "Dec 6",
-        "summary": "Cloudy, 2% chance of rain. Max ~33°C."
+        "summary": "Cloudy, 0% chance of rain. Max ~33°C."
       },
       {
         "date": "Dec 7",
