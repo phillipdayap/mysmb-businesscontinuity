@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-07T11:00:00+08:00",
+  "generated_at": "2026-12-07T12:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -17,15 +17,15 @@ window.PBCA_FEED = {
     "outlook_3day": [
       {
         "date": "Dec 7",
-        "summary": "Cloudy, 0% chance of rain. Max ~34°C."
+        "summary": "Cloudy, 4% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 8",
-        "summary": "Light drizzle, 43% chance of rain. Max ~34°C."
+        "summary": "Light drizzle, 57% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 9",
-        "summary": "Partly cloudy, 4% chance of rain. Max ~34°C."
+        "summary": "Partly cloudy, 8% chance of rain. Max ~34°C."
       }
     ],
     "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Cloudy in Metro Manila; max ~34°C.",
@@ -195,6 +195,23 @@ window.PBCA_FEED = {
     ]
   },
   "notifications": [
+    {
+      "id": "2026-12-07-digest",
+      "type": "digest",
+      "tier": 1,
+      "tier_label": "MONITOR",
+      "timestamp": "2026-12-07T12:00:00+08:00",
+      "title": "PH hazard brief — Dec 7, 2026 — No action",
+      "bottom_line": "Makati: No action needed today. Normal operations.",
+      "sms": "MYSMB brief Dec 7, 2026: Makati: No action needed today. Normal operations. 3-day + heat index in the app.",
+      "body": "Calm — no active cyclone, no NCR quakes. Heat index today ~36°C (Extreme Caution). Staff/commute areas: all clear. Seismic: 1 M4.0+ event(s) in the PH region (last 24h); none near Metro Manila. 3-day outlook — Dec 7: Cloudy, 4% chance of rain. Max ~34°C. Dec 8: Light drizzle, 57% chance of rain. Max ~34°C. Dec 9: Partly cloudy, 8% chance of rain. Max ~34°C.",
+      "sources": [
+        {
+          "label": "PAGASA — Tropical Cyclone Bulletin",
+          "url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
+        }
+      ]
+    },
     {
       "id": "2026-12-06-digest",
       "type": "digest",
@@ -681,23 +698,6 @@ window.PBCA_FEED = {
       "bottom_line": "Makati: No action needed today. Normal operations.",
       "sms": "MYSMB brief Nov 8, 2026: Makati: No action needed today. Normal operations. 3-day + heat index in the app.",
       "body": "Calm — no active cyclone, no NCR quakes. Heat index today ~36°C (Extreme Caution). Staff/commute areas: all clear. Seismic: 1 M4.0+ event(s) in the PH region (last 24h); none near Metro Manila. 3-day outlook — Nov 8: Light drizzle, 88% chance of rain. Max ~33°C. Nov 9: Drizzle, 84% chance of rain. Max ~33°C. Nov 10: Light drizzle, 37% chance of rain. Max ~32°C.",
-      "sources": [
-        {
-          "label": "PAGASA — Tropical Cyclone Bulletin",
-          "url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-07-digest",
-      "type": "digest",
-      "tier": 1,
-      "tier_label": "MONITOR",
-      "timestamp": "2026-11-07T12:00:00+08:00",
-      "title": "PH hazard brief — Nov 7, 2026 — No action",
-      "bottom_line": "Makati: No action needed today. Normal operations.",
-      "sms": "MYSMB brief Nov 7, 2026: Makati: No action needed today. Normal operations. 3-day + heat index in the app.",
-      "body": "Calm — no active cyclone, no NCR quakes. Heat index today ~36°C (Extreme Caution). Staff/commute areas: all clear. Seismic: 1 M4.0+ event(s) in the PH region (last 24h); none near Metro Manila. 3-day outlook — Nov 7: Light drizzle, 80% chance of rain. Max ~33°C. Nov 8: Light drizzle, 67% chance of rain. Max ~34°C. Nov 9: Light drizzle, 73% chance of rain. Max ~33°C.",
       "sources": [
         {
           "label": "PAGASA — Tropical Cyclone Bulletin",
