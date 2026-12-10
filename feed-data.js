@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-10T20:00:00+08:00",
+  "generated_at": "2026-12-10T21:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -21,7 +21,7 @@ window.PBCA_FEED = {
       },
       {
         "date": "Dec 11",
-        "summary": "Light drizzle, 41% chance of rain. Max ~34°C."
+        "summary": "Drizzle, 41% chance of rain. Max ~33°C."
       },
       {
         "date": "Dec 12",
@@ -124,7 +124,7 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 2.7,
-          "total_mm": 9
+          "total_mm": 8
         },
         {
           "name": "Dasmariñas",
