@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-10T14:00:00+08:00",
+  "generated_at": "2026-12-10T15:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -17,18 +17,18 @@ window.PBCA_FEED = {
     "outlook_3day": [
       {
         "date": "Dec 10",
-        "summary": "Rain showers, 75% chance of rain. Max ~32°C."
+        "summary": "Rain showers, 75% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 11",
-        "summary": "Light drizzle, 33% chance of rain. Max ~33°C."
+        "summary": "Light drizzle, 33% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 12",
         "summary": "Mainly clear, 4% chance of rain. Max ~34°C."
       }
     ],
-    "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Rain showers in Metro Manila; max ~32°C.",
+    "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Rain showers in Metro Manila; max ~34°C.",
     "heat_index": {
       "max_c": 36,
       "category": "Extreme Caution",
