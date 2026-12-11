@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-11T21:00:00+08:00",
+  "generated_at": "2026-12-11T22:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -17,18 +17,18 @@ window.PBCA_FEED = {
     "outlook_3day": [
       {
         "date": "Dec 11",
-        "summary": "Drizzle, 75% chance of rain. Max ~34°C."
+        "summary": "Heavy drizzle, 75% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 12",
-        "summary": "Light drizzle, 2% chance of rain. Max ~34°C."
+        "summary": "Drizzle, 2% chance of rain. Max ~34°C."
       },
       {
         "date": "Dec 13",
-        "summary": "Light drizzle, 8% chance of rain. Max ~34°C."
+        "summary": "Mainly clear, 8% chance of rain. Max ~34°C."
       }
     ],
-    "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Drizzle in Metro Manila; max ~34°C.",
+    "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Heavy drizzle in Metro Manila; max ~34°C.",
     "heat_index": {
       "max_c": 37,
       "category": "Extreme Caution",
@@ -38,8 +38,8 @@ window.PBCA_FEED = {
       "level": "Low",
       "category": "No heavy rain forecast",
       "tier": 1,
-      "max_mm_hr": 0.7,
-      "total_mm_today": 3,
+      "max_mm_hr": 1,
+      "total_mm_today": 4,
       "note": "No heavy rain forecast for Metro Manila (Open-Meteo)."
     },
     "flood_official": null,
@@ -59,16 +59,16 @@ window.PBCA_FEED = {
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.7,
-          "total_mm": 3
+          "max_mm_hr": 1.1,
+          "total_mm": 4
         },
         {
           "name": "Manila",
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.7,
-          "total_mm": 3
+          "max_mm_hr": 1,
+          "total_mm": 4
         },
         {
           "name": "Marikina",
@@ -83,8 +83,8 @@ window.PBCA_FEED = {
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.9,
-          "total_mm": 2
+          "max_mm_hr": 1.1,
+          "total_mm": 3
         },
         {
           "name": "Parañaque / Las Piñas",
@@ -99,7 +99,7 @@ window.PBCA_FEED = {
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.7,
+          "max_mm_hr": 1.3,
           "total_mm": 4
         },
         {
@@ -124,7 +124,7 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.6,
-          "total_mm": 1
+          "total_mm": 2
         },
         {
           "name": "Dasmariñas",
@@ -139,23 +139,23 @@ window.PBCA_FEED = {
           "region": "Laguna",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.1,
-          "total_mm": 0
+          "max_mm_hr": 0.2,
+          "total_mm": 1
         },
         {
           "name": "Santa Rosa / Calamba",
           "region": "Laguna",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.9,
-          "total_mm": 3
+          "max_mm_hr": 1.9,
+          "total_mm": 6
         },
         {
           "name": "Meycauayan / Marilao",
           "region": "Bulacan",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.7,
+          "max_mm_hr": 1.3,
           "total_mm": 4
         },
         {
