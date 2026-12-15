@@ -2,7 +2,7 @@
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-15T20:00:00+08:00",
+  "generated_at": "2026-12-15T21:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -59,7 +59,7 @@
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.7,
-          "total_mm": 2
+          "total_mm": 1
         },
         {
           "name": "Manila",
@@ -74,7 +74,7 @@
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.3,
+          "max_mm_hr": 0.2,
           "total_mm": 1
         },
         {
@@ -90,8 +90,8 @@
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.3,
-          "total_mm": 1
+          "max_mm_hr": 0.1,
+          "total_mm": 0
         },
         {
           "name": "Caloocan / Valenzuela",
@@ -99,7 +99,7 @@
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.2,
-          "total_mm": 0
+          "total_mm": 1
         },
         {
           "name": "Antipolo",
@@ -130,7 +130,7 @@
           "region": "Cavite",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.1,
+          "max_mm_hr": 0,
           "total_mm": 0
         },
         {
@@ -155,7 +155,7 @@
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.2,
-          "total_mm": 0
+          "total_mm": 1
         },
         {
           "name": "San Jose del Monte",
