@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-18T21:00:00+08:00",
+  "generated_at": "2026-12-18T22:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -21,7 +21,7 @@ window.PBCA_FEED = {
       },
       {
         "date": "Dec 19",
-        "summary": "Light drizzle, 55% chance of rain. Max ~33°C."
+        "summary": "Drizzle, 55% chance of rain. Max ~33°C."
       },
       {
         "date": "Dec 20",
@@ -147,8 +147,8 @@ window.PBCA_FEED = {
           "region": "Laguna",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.5,
-          "total_mm": 2
+          "max_mm_hr": 0.3,
+          "total_mm": 1
         },
         {
           "name": "Meycauayan / Marilao",
