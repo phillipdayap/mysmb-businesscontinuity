@@ -2,7 +2,7 @@
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-27T21:00:00+08:00",
+  "generated_at": "2026-12-27T22:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -20,7 +20,7 @@
       },
       {
         "date": "Dec 28",
-        "summary": "Rain showers, 84% chance of rain. Max ~31°C."
+        "summary": "Drizzle, 84% chance of rain. Max ~30°C."
       },
       {
         "date": "Dec 29",
@@ -131,7 +131,7 @@
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 4.1,
-          "total_mm": 17
+          "total_mm": 16
         },
         {
           "name": "San Pedro / Biñan",
@@ -139,7 +139,7 @@
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 2.1,
-          "total_mm": 10
+          "total_mm": 12
         },
         {
           "name": "Santa Rosa / Calamba",
