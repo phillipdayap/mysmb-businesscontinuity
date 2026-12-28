@@ -2,7 +2,7 @@
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2026-12-28T22:00:00+08:00",
+  "generated_at": "2026-12-28T23:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -20,7 +20,7 @@
       },
       {
         "date": "Dec 29",
-        "summary": "Light drizzle, 35% chance of rain. Max ~31°C."
+        "summary": "Light drizzle, 31% chance of rain. Max ~31°C."
       },
       {
         "date": "Dec 30",
