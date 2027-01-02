@@ -3,7 +3,7 @@ window.PBCA_FEED = {
   "app": "PH Business Continuity Advisory",
   "client": "mySMB.com",
   "location": "Makati City, Metro Manila",
-  "generated_at": "2027-01-02T20:00:00+08:00",
+  "generated_at": "2027-01-02T21:00:00+08:00",
   "current": {
     "tier": 1,
     "tier_label": "MONITOR",
@@ -21,11 +21,11 @@ window.PBCA_FEED = {
       },
       {
         "date": "Jan 3",
-        "summary": "Drizzle, 100% chance of rain. Max ~33°C."
+        "summary": "Rain showers, 100% chance of rain. Max ~32°C."
       },
       {
         "date": "Jan 4",
-        "summary": "Light drizzle, 63% chance of rain. Max ~32°C."
+        "summary": "Drizzle, 63% chance of rain. Max ~31°C."
       }
     ],
     "weather": "No active tropical cyclone within the Philippine Area of Responsibility. Light drizzle in Metro Manila; max ~33°C.",
@@ -60,7 +60,7 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 1.7,
-          "total_mm": 3
+          "total_mm": 5
         },
         {
           "name": "Manila",
@@ -76,7 +76,7 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 1.4,
-          "total_mm": 3
+          "total_mm": 4
         },
         {
           "name": "Pasig",
@@ -84,15 +84,15 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.4,
-          "total_mm": 1
+          "total_mm": 2
         },
         {
           "name": "Parañaque / Las Piñas",
           "region": "Metro Manila",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.4,
-          "total_mm": 1
+          "max_mm_hr": 0.8,
+          "total_mm": 2
         },
         {
           "name": "Caloocan / Valenzuela",
@@ -124,7 +124,7 @@ window.PBCA_FEED = {
           "level": "Low",
           "tier": 1,
           "max_mm_hr": 0.6,
-          "total_mm": 1
+          "total_mm": 2
         },
         {
           "name": "Dasmariñas",
@@ -139,7 +139,7 @@ window.PBCA_FEED = {
           "region": "Laguna",
           "level": "Low",
           "tier": 1,
-          "max_mm_hr": 0.1,
+          "max_mm_hr": 0.2,
           "total_mm": 0
         },
         {
